@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importaciones OVR</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f5f9fc;
+      color: #222;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header img {
+      height: 100px;
+      margin-bottom: 10px;
+    }
+    nav {
+      background-color: #005599;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      text-align: center;
+    }
+    h2 {
+      color: #003366;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .producto {
+      background: white;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .producto:hover {
+      transform: translateY(-5px);
+    }
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: 2rem auto;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    form button {
+      background-color: #005599;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    form button:hover {
+      background-color: #003f73;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+    footer a {
+      color: #00aaff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Imagen de WhatsApp 2025-11-04 a las 21.41.37_1ac64903.jpg" alt="Logo Importaciones OVR">
+    <h1>Importaciones OVR</h1>
+    <p><em>Importaciones que impulsan tu crecimiento</em></p>
+  </header>
+
+  <nav>
+    <a href="#quienes-somos">Quiénes Somos</a>
+    <a href="#servicios">A Qué Nos Dedicamos</a>
+    <a href="#productos">Nuestros Productos</a>
+    <a href="#mision-vision">Misión y Visión</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="quienes-somos">
+    <h2>Quiénes Somos</h2>
+    <p>En <strong>Importaciones OVR</strong> somos una empresa guatemalteca dedicada a ofrecer soluciones de importación de productos de alta calidad. Nuestro objetivo es impulsar el crecimiento de empresas y emprendedores mediante productos tecnológicos, industriales y de uso cotidiano que cumplen con los más altos estándares.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>A Qué Nos Dedicamos</h2>
+    <p>Nos especializamos en la importación de una amplia gama de productos, incluyendo tecnología inteligente, autopartes y artículos para el hogar. Trabajamos con los mejores proveedores internacionales para garantizar un servicio eficiente, seguro y accesible para nuestros clientes.</p>
+  </section>
+
+  <section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://m.media-amazon.com/images/I/61zXUO7K7YL._AC_SL1500_.jpg" alt="Bocina Alexa">
+        <h3>Bocinas Inteligentes</h3>
+        <p>Ofrecemos bocinas inteligentes como Alexa y Google Home para modernizar tu hogar u oficina.</p>
+        <a href="https://www.amazon.com/-/es/dp/B084J4MZK6" target="_blank">Ver más</a>
+      </div>
+      <div class="producto">
+        <img src="https://m.media-amazon.com/images/I/71GvDTm8pBL._AC_SL1500_.jpg" alt="Llantas">
+        <h3>Llantas y Mecánica</h3>
+        <p>Importamos llantas de alto rendimiento y repuestos mecánicos de marcas reconocidas a nivel mundial.</p>
+        <a href="https://www.michelin.com/" target="_blank">Ver más</a>
+      </div>
+      <div class="producto">
+        <img src="https://m.media-amazon.com/images/I/61KjL3hT6HL._AC_SL1500_.jpg" alt="Herramientas">
+        <h3>Herramientas Profesionales</h3>
+        <p>Contamos con herramientas y equipos para talleres y empresas del sector industrial.</p>
+        <a href="https://www.dewalt.com/" target="_blank">Ver más</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="mision-vision">
+    <h2>Misión y Visión</h2>
+    <h3>Misión</h3>
+    <p>Brindar a nuestros clientes productos importados de calidad superior, con un servicio personalizado y confiable que fortalezca su crecimiento empresarial y personal.</p>
+    <h3>Visión</h3>
+    <p>Ser líderes en el mercado guatemalteco de importaciones, reconocidos por nuestra eficiencia, transparencia y compromiso con el desarrollo sostenible.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Deseas más información o cotizar un producto? Contáctanos:</p>
+    <p>Email: <a href="mailto:importadoraovr@gmail.com">importadoraovr@gmail.com</a></p>
+    <p>Teléfono: +502 1234 5678</p>
+    <p>Dirección: Ciudad de Guatemala, Guatemala</p>
+
+    <form action="mailto:importadoraovr@gmail.com" method="post" enctype="text/plain">
+      <h3>Solicitar Cotización</h3>
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo electrónico" required>
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje o producto de interés" required></textarea>
+      <button type="submit">Enviar Cotización</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Importaciones OVR - Importaciones que impulsan tu crecimiento</p>
+  </footer>
+
+</body>
+</html>
